@@ -1,1 +1,1 @@
-# Ceautics-quiz-1
+# Ceutics-quiz-1
